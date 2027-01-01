@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nasib’s Nursery — Organic Plants, Fresh Vegetables &amp; Single-Source A2 Milk</title>
+  <meta name="description"
+    content="Nasib’s Nursery offers fruit, vegetable, medicinal, ornamental, indoor, and tree plants alongside organic fresh vegetables and single-source A2 milk products." />
+  <link rel="icon" type="image/png" href="assets/logo/nasibs-nursery-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #FAFBF7;
+      --surface-sage: #EEF3EC;
+      --surface-card: #FFFFFF;
+      --green-deep: #2D5A27;
+      --green-moss: #43703C;
+      --terracotta: #C87D55;
+      --ink: #1C261B;
+      --ink-muted: #4E5D4C;
+      --border: #D4DFD1;
+      --focus-ring: #C87D55;
+
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      --container: 1140px;
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-pill: 999px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 251, 247, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 76px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--green-deep);
+    }
+
+    .brand img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--green-deep);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius-pill);
+      font-family: var(--font-sans);
+      font-weight: 600;
+      font-size: 0.94rem;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--green-deep);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background-color: #23471E;
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--green-deep);
+      border-color: var(--green-deep);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--surface-sage);
+    }
+
+    .btn-sm {
+      padding: 8px 16px;
+      font-size: 0.875rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding-block: 52px 60px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+      line-height: 1.12;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 0 0 18px;
+      max-width: 16ch;
+    }
+
+    .hero-copy {
+      font-size: 1.08rem;
+      color: var(--ink-muted);
+      max-width: 54ch;
+      margin: 0 0 26px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+
+    .hero-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .hero-pillars strong {
+      display: block;
+      color: var(--green-deep);
+      font-weight: 700;
+      font-size: 0.98rem;
+      margin-bottom: 2px;
+    }
+
+    .hero-emblem-card {
+      background: var(--surface-card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .hero-main-photo {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-media-meta {
+      padding: 16px 22px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .hero-emblem-caption {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: var(--green-deep);
+      font-weight: 600;
+    }
+
+    .hero-emblem-sub {
+      margin: 2px 0 0;
+      font-size: 0.88rem;
+      color: var(--terracotta);
+      font-weight: 600;
+    }
+
+    .hero-mini-logo {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      object-fit: contain;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: 68px;
+    }
+
+    .section-header {
+      margin-bottom: 36px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3vw, 2.3rem);
+      line-height: 1.2;
+      margin: 0 0 8px;
+      color: var(--ink);
+    }
+
+    .section-subtitle {
+      margin: 0;
+      color: var(--ink-muted);
+      max-width: 60ch;
+    }
+
+    /* Sub-group headings */
+    .group-block+.group-block {
+      margin-top: 48px;
+    }
+
+    .group-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 20px;
+      padding-bottom: 12px;
+      margin-bottom: 22px;
+      border-bottom: 1.5px solid var(--green-deep);
+    }
+
+    .group-title {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin: 0;
+      color: var(--green-deep);
+    }
+
+    .group-desc {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--ink-muted);
+    }
+
+    /* 3-Column Plant Cards */
+    .plant-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .plant-card {
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .plant-photo {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      background: var(--surface-sage);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .plant-body {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .plant-title {
+      font-family: var(--font-display);
+      font-size: 1.24rem;
+      font-weight: 600;
+      margin: 0 0 6px;
+      color: var(--ink);
+    }
+
+    .plant-desc {
+      margin: 0 0 14px;
+      color: var(--ink-muted);
+      font-size: 0.93rem;
+    }
+
+    .varieties-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .varieties-list li {
+      font-size: 0.84rem;
+      font-weight: 500;
+      padding: 4px 11px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-pill);
+      color: var(--ink);
+    }
+
+    .plant-footer {
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .plant-tag {
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--green-moss);
+    }
+
+    /* Farm & Dairy Band */
+    .farm-band {
+      background: var(--surface-sage);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .farm-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .farm-card {
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .farm-photo {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .farm-body {
+      padding: 26px 28px 28px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .farm-badge {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 10px;
+    }
+
+    .badge-green {
+      background: #E4EFE2;
+      color: var(--green-deep);
+    }
+
+    .badge-terracotta {
+      background: #F6E6DC;
+      color: #9E5732;
+    }
+
+    .farm-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+
+    .farm-card p {
+      margin: 0 0 14px;
+      color: var(--ink-muted);
+      font-size: 0.96rem;
+    }
+
+    .farm-points {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--ink);
+      font-size: 0.92rem;
+    }
+
+    .farm-points li+li {
+      margin-top: 6px;
+    }
+
+    /* Visit & Enquiry */
+    .enquiry-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 44px;
+      align-items: start;
+    }
+
+    .info-list {
+      display: grid;
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .info-row {
+      padding: 18px 20px;
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+
+    .info-row strong {
+      display: block;
+      color: var(--green-deep);
+      margin-bottom: 4px;
+    }
+
+    .info-row span {
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+    }
+
+    .enquiry-form {
+      background: var(--surface-card);
+      border: 1.5px solid var(--green-deep);
+      border-radius: var(--radius-md);
+      padding: 30px;
+    }
+
+    .contact-methods {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .contact-method-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 18px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      transition: border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .contact-method-link:hover {
+      border-color: var(--green-deep);
+      background: var(--surface-sage);
+    }
+
+    .contact-method-link strong {
+      display: block;
+      color: var(--green-deep);
+      font-size: 0.95rem;
+    }
+
+    .contact-method-link span {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .contact-action-pill {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--green-deep);
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--surface-sage);
+      white-space: nowrap;
+    }
+
+    .form-title {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      margin: 0 0 6px;
+    }
+
+    .form-sub {
+      margin: 0 0 22px;
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+    }
+
+    .field-group {
+      margin-bottom: 18px;
+    }
+
+    .field-group label,
+    .fieldset-legend {
+      display: block;
+      font-weight: 600;
+      font-size: 0.88rem;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+
+    .pill-group-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin: 10px 0 6px;
+      display: block;
+    }
+
+    .field-input,
+    .field-textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+      color: var(--ink);
+      background: var(--bg);
+    }
+
+    .field-textarea {
+      min-height: 92px;
+      resize: vertical;
+    }
+
+    .interest-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .interest-pill input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .interest-pill span {
+      display: inline-block;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .interest-pill input:checked+span {
+      background: var(--green-deep);
+      color: #FFFFFF;
+      border-color: var(--green-deep);
+    }
+
+    .interest-pill input:focus-visible+span {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    .form-status {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-sage);
+      border: 1px solid var(--green-deep);
+      color: var(--ink);
+      font-size: 0.94rem;
+      display: none;
+    }
+
+    .form-status.is-visible {
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding-block: 30px;
+      background: var(--surface-card);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      color: var(--green-deep);
+    }
+
+    .footer-brand img {
+      width: 34px;
+      height: 34px;
+      object-fit: contain;
+    }
+
+    @media (max-width: 980px) {
+      .plant-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 820px) {
+
+      .hero-grid,
+      .hero-pillars,
+      .plant-grid,
+      .farm-grid,
+      .enquiry-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding-block: 34px 44px;
+      }
+
+      .section {
+        padding-block: 50px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo/nasibs-nursery-logo.png" alt="Nasib's Nursery logo" />
+        <span>Nasib’s Nursery</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#nursery-plants">Nursery Plants</a>
+        <a href="#farm-dairy">Vegetables &amp; A2 Dairy</a>
+        <a href="#visit">Visit &amp; Enquire</a>
+      </nav>
+
+      <a href="#visit" class="btn btn-primary btn-sm">Enquire Now</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1 class="hero-title">Healthy roots, fresh harvests, and pure A2 dairy.</h1>
+          <p class="hero-copy">
+            Welcome to Nasib’s Nursery — an organic plant nursery and family farmstead offering hardy fruit, vegetable,
+            medicinal, ornamental, indoor, and tree saplings alongside daily organic vegetables and single-source A2
+            milk products.
+          </p>
+          <div class="hero-actions">
+            <a href="#nursery-plants" class="btn btn-primary">Browse Nursery Plants</a>
+            <a href="#farm-dairy" class="btn btn-secondary">Fresh Vegetables &amp; A2 Milk</a>
+          </div>
+          <div class="hero-pillars">
+            <div>
+              <strong>Edible &amp; Garden</strong>
+              <span>Fruit, vegetable &amp; herbal saplings</span>
+            </div>
+            <div>
+              <strong>Ornamental &amp; Trees</strong>
+              <span>Flowers, indoor greens &amp; shade trees</span>
+            </div>
+            <div>
+              <strong>Farm &amp; A2 Dairy</strong>
+              <span>Organic vegetables &amp; pure A2 milk</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-emblem-card">
+          <img class="hero-main-photo" src="assets/images/hero.png"
+            alt="Nasib's Nursery storefront and organic nursery sign" />
+          <div class="hero-media-meta">
+            <div>
+              <p class="hero-emblem-caption">Nasib’s Organic Nursery</p>
+              <p class="hero-emblem-sub">Nursery Plants • Fresh Produce • A2 Dairy</p>
+            </div>
+            <img class="hero-mini-logo" src="assets/logo/nasibs-nursery-logo.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Nursery Plants (Structured into 2 logical groups) -->
+    <section id="nursery-plants" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Nursery Plants</h2>
+          <p class="section-subtitle">
+            Organized into edible garden plants and ornamental, indoor, and forestry varieties so you can find the right
+            saplings for your home or farm.
+          </p>
+        </div>
+
+        <!-- Group A: Edible & Medicinal -->
+        <div class="group-block">
+          <div class="group-header">
+            <h3 class="group-title">Edible, Kitchen Garden &amp; Medicinal Plants</h3>
+            <p class="group-desc">Grafted fruit saplings, seasonal vegetable seedlings, and chemical-free herbs</p>
+          </div>
+
+          <div class="plant-grid">
+            <article class="plant-card">
+              <img class="plant-photo" src="assets/images/fruit-plants.jpg"
+                alt="Healthy grafted mango, guava, and papaya saplings in nursery grow bags" loading="lazy" />
+              <div class="plant-body">
+                <div>
+                  <h4 class="plant-title">Fruit Plants</h4>
+                  <p class="plant-desc">Healthy grafted orchard saplings suited for home backyards and commercial
+                    plantations.</p>
+                  <ul class="varieties-list">
+                    <li>Mango</li>
+                    <li>Guava</li>
+                    <li>Litchi</li>
+                    <li>Papaya</li>
+                  </ul>
+                </div>
+                <div class="plant-footer">
+                  <span class="plant-tag">Orchard Saplings</span>
+                  <button type="button" class="btn btn-secondary btn-sm enquire-trigger"
+                    data-category="Fruit Plants">Enquire</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="plant-card">
+              <img class="plant-photo" src="assets/images/vegetable-plants.jpg"
+                alt="Tomato, green chilli, and brinjal seedlings in organic nursery trays" loading="lazy" />
+              <div class="plant-body">
+                <div>
+                  <h4 class="plant-title">Vegetable Plants</h4>
+                  <p class="plant-desc">Vigorous, nursery-hardened seedlings ready to transplant into kitchen gardens
+                    and beds.</p>
+                  <ul class="varieties-list">
+                    <li>Tomato</li>
+                    <li>Chilli</li>
+                    <li>Brinjal</li>
+                    <li>&amp; More</li>
+                  </ul>
+                </div>
+                <div class="plant-footer">
+                  <span class="plant-tag">Kitchen Garden</span>
+                  <button type="button" class="btn btn-secondary btn-sm enquire-trigger"
+                    data-category="Vegetable Plants">Enquire</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="plant-card">
+              <img class="plant-photo" src="assets/images/medicinal-herbal-plants.jpg"
+                alt="Organic tulsi, mint, aloe vera, and lemongrass in terracotta pots" loading="lazy" />
+              <div class="plant-body">
+                <div>
+                  <h4 class="plant-title">Medicinal &amp; Herbal Plants</h4>
+                  <p class="plant-desc">Organically nurtured culinary and traditional wellness herbs grown without
+                    synthetic sprays.</p>
+                  <ul class="varieties-list">
+                    <li>Tulsi &amp; Mint</li>
+                    <li>Aloe Vera</li>
+                    <li>Culinary &amp; Wellness Herbs</li>
+                  </ul>
+                </div>
+                <div class="plant-footer">
+                  <span class="plant-tag">Chemical-Free Herbs</span>
+                  <button type="button" class="btn btn-secondary btn-sm enquire-trigger"
+                    data-category="Medicinal & Herbal Plants">Enquire</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Group B: Ornamental, Indoor & Trees -->
+        <div class="group-block">
+          <div class="group-header">
+            <h3 class="group-title">Ornamental, Indoor &amp; Tree Plants</h3>
+            <p class="group-desc">Flowering beds, air-freshening indoor greens, and hardy shade &amp; timber trees</p>
+          </div>
+
+          <div class="plant-grid">
+            <article class="plant-card">
+              <img class="plant-photo" src="assets/images/ornamental-plants.jpg"
+                alt="Blooming roses, hibiscus, and marigolds in terracotta pots at the nursery" loading="lazy" />
+              <div class="plant-body">
+                <div>
+                  <h4 class="plant-title">Ornamental Plants</h4>
+                  <p class="plant-desc">Seasonal and perennial flowering plants to brighten lawns, terraces, and garden
+                    borders.</p>
+                  <ul class="varieties-list">
+                    <li>Rose</li>
+                    <li>Hibiscus</li>
+                    <li>Marigold</li>
+                  </ul>
+                </div>
+                <div class="plant-footer">
+                  <span class="plant-tag">Flowering Plants</span>
+                  <button type="button" class="btn btn-secondary btn-sm enquire-trigger"
+                    data-category="Ornamental Plants">Enquire</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="plant-card">
+              <img class="plant-photo" src="assets/images/indoor-plants.jpg"
+                alt="Areca Palm and trailing Money Plant in bright natural indoor light" loading="lazy" />
+              <div class="plant-body">
+                <div>
+                  <h4 class="plant-title">Indoor Plants</h4>
+                  <p class="plant-desc">Low-maintenance, air-freshening foliage for living rooms, balconies, and
+                    workspaces.</p>
+                  <ul class="varieties-list">
+                    <li>Money Plant</li>
+                    <li>Areca Palm</li>
+                    <li>&amp; More</li>
+                  </ul>
+                </div>
+                <div class="plant-footer">
+                  <span class="plant-tag">Shade-Friendly</span>
+                  <button type="button" class="btn btn-secondary btn-sm enquire-trigger"
+                    data-category="Indoor Plants">Enquire</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="plant-card">
+              <img class="plant-photo" src="assets/images/tree-plants.jpg"
+                alt="Young neem, shisham, and poplar tree saplings in sunlit nursery rows" loading="lazy" />
+              <div class="plant-body">
+                <div>
+                  <h4 class="plant-title">Tree Plants</h4>
+                  <p class="plant-desc">Strong shade, timber, and boundary tree saplings for farms, avenues, and
+                    estates.</p>
+                  <ul class="varieties-list">
+                    <li>Poplar</li>
+                    <li>Neem</li>
+                    <li>Shisham</li>
+                    <li>&amp; More</li>
+                  </ul>
+                </div>
+                <div class="plant-footer">
+                  <span class="plant-tag">Shade &amp; Timber</span>
+                  <button type="button" class="btn btn-secondary btn-sm enquire-trigger"
+                    data-category="Tree Plants">Enquire</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Farm-Fresh Produce & A2 Dairy -->
+    <section id="farm-dairy" class="section farm-band">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Farm-Fresh Vegetables &amp; Single-Source A2 Dairy</h2>
+          <p class="section-subtitle">
+            Harvested and prepared daily on our own farmstead with complete transparency from soil and herd to your
+            table.
+          </p>
+        </div>
+
+        <div class="farm-grid">
+          <article class="farm-card">
+            <img class="farm-photo" src="assets/images/organic-vegetables.jpg"
+              alt="Freshly harvested organic vegetables in a woven farm basket" loading="lazy" />
+            <div class="farm-body">
+              <div>
+                <span class="farm-badge badge-green">Organic Produce</span>
+                <h3>Organic &amp; Fresh Vegetables</h3>
+                <p>
+                  Our vegetable beds are nourished with natural compost and organic care so every harvest is crisp,
+                  flavorful, and chemical-free.
+                </p>
+                <ul class="farm-points">
+                  <li>Picked fresh in small batches according to season</li>
+                  <li>Grown without synthetic chemical fertilizers or sprays</li>
+                  <li>Available directly at the nursery alongside our seedlings</li>
+                </ul>
+              </div>
+              <div class="plant-footer">
+                <span class="plant-tag">Farm-Direct Harvest</span>
+                <button type="button" class="btn btn-secondary btn-sm enquire-trigger"
+                  data-category="Organic & Fresh Vegetables">Enquire</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="farm-card">
+            <img class="farm-photo" src="assets/images/a2-milk-products.jpg"
+              alt="Pure single-source A2 milk bottle, fresh curd, and golden ghee" loading="lazy" />
+            <div class="farm-body">
+              <div>
+                <span class="farm-badge badge-terracotta">Single-Source Dairy</span>
+                <h3>Fresh Single-Source A2 Milk &amp; Products</h3>
+                <p>
+                  Pure, unmixed A2 milk from our single dedicated farm herd — never pooled from external sources — plus
+                  traditional A2 dairy products.
+                </p>
+                <ul class="farm-points">
+                  <li>100% single-source traceability from farm to bottle</li>
+                  <li>Fresh daily availability for local households</li>
+                  <li>Wholesome A2 dairy products prepared with care</li>
+                </ul>
+              </div>
+              <div class="plant-footer">
+                <span class="plant-tag" style="color: #A65E38;">Fresh Daily A2 Dairy</span>
+                <button type="button" class="btn btn-secondary btn-sm enquire-trigger"
+                  data-category="A2 Milk & Products">Enquire</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Visit & Enquiry -->
+    <section id="visit" class="section">
+      <div class="container enquiry-grid">
+        <div>
+          <h2 class="section-title">Visit Nasib’s Nursery or Send an Enquiry</h2>
+          <p class="section-subtitle">
+            Whether you are planting a kitchen garden, establishing an orchard, or picking up fresh organic vegetables
+            and A2 milk, we are happy to help.
+          </p>
+
+          <div class="info-list">
+            <div class="info-row">
+              <strong>Nursery &amp; Farm Pickup</strong>
+              <span>Walk in to hand-pick saplings, potted indoor plants, seasonal vegetables, and daily A2 dairy.</span>
+            </div>
+            <div class="info-row">
+              <strong>Home Gardens &amp; Bulk Sapling Orders</strong>
+              <span>Custom sapling lots available for Mango, Guava, Litchi, Papaya, Poplar, Neem, and Shisham.</span>
+            </div>
+            <div class="info-row">
+              <strong>Daily Hours</strong>
+              <span>Open Monday – Sunday, Morning to Evening (seasonal timings).</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="contactCard" class="enquiry-form">
+          <h3 class="form-title">Get in Touch Directly</h3>
+          <p class="form-sub">Reach us directly by phone, WhatsApp, or email — no account or form submission needed.</p>
+
+          <div class="contact-methods">
+              <a class="contact-method-link" href="tel:+918901452905">
+                <div>
+                  <strong>Call the Nursery</strong>
+                  <span>+91 89014 52905</span>
+                </div>
+                <span class="contact-action-pill">Call Now</span>
+              </a>
+
+                <a id="whatsappLink" class="contact-method-link"
+                  href="https://wa.me/918901452905?text=Hello%20Nasib%E2%80%99s%20Nursery%2C%20I%20would%20like%20to%20enquire%20about%20plants%20and%20produce."
+                  target="_blank" rel="noopener noreferrer">
+                  <div>
+                    <strong>WhatsApp Enquiry</strong>
+                    <span>Chat for sapling availability &amp; daily A2 milk</span>
+                  </div>
+                  <span class="contact-action-pill">Message</span>
+                </a>
+
+                  <a id="emailLink" class="contact-method-link"
+                    href="mailto:nasibsnursery@gmail.com?subject=Nursery%20%26%20Farm%20Enquiry">
+                    <div>
+                      <strong>Email Us</strong>
+                      <span>nasibsnursery@gmail.com</span>
+                    </div>
+                    <span class="contact-action-pill">Send Email</span>
+                  </a>
+          </div>
+
+          <div class="field-group" style="margin-bottom: 0;">
+            <span class="fieldset-legend">Optional: Pre-fill WhatsApp / Email with your interests</span>
+
+            <span class="pill-group-label">Nursery Plants</span>
+            <div class="interest-pills">
+              <label class="interest-pill"><input type="checkbox" name="interest" value="Fruit Plants" /><span>Fruit
+                  Plants</span></label>
+              <label class="interest-pill"><input type="checkbox" name="interest"
+                  value="Vegetable Plants" /><span>Vegetable Plants</span></label>
+              <label class="interest-pill"><input type="checkbox" name="interest"
+                  value="Medicinal & Herbal Plants" /><span>Medicinal &amp; Herbal</span></label>
+              <label class="interest-pill"><input type="checkbox" name="interest"
+                  value="Ornamental Plants" /><span>Ornamental</span></label>
+              <label class="interest-pill"><input type="checkbox" name="interest" value="Indoor Plants" /><span>Indoor
+                  Plants</span></label>
+              <label class="interest-pill"><input type="checkbox" name="interest" value="Tree Plants" /><span>Tree
+                  Plants</span></label>
+            </div>
+
+            <span class="pill-group-label">Farm Produce &amp; A2 Dairy</span>
+            <div class="interest-pills">
+              <label class="interest-pill"><input type="checkbox" name="interest"
+                  value="Organic & Fresh Vegetables" /><span>Organic Vegetables</span></label>
+              <label class="interest-pill"><input type="checkbox" name="interest" value="A2 Milk & Products" /><span>A2
+                  Milk &amp; Products</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo/nasibs-nursery-logo.png" alt="" />
+        <span>Nasib’s Nursery</span>
+      </div>
+      <span>Organic Plants • Fresh Vegetables • Single-Source A2 Milk &amp; Products</span>
+      <span>&copy; <span id="year"></span> Nasib’s Nursery</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      const whatsappLink = document.getElementById('whatsappLink');
+      const emailLink = document.getElementById('emailLink');
+      const checkboxes = document.querySelectorAll('input[name="interest"]');
+
+      function updateContactLinks() {
+        const selected = Array.from(checkboxes)
+          .filter((el) => el.checked)
+          .map((el) => el.value);
+        const msg = selected.length
+          ? `Hello Nasib’s Nursery, I would like to enquire about: ${selected.join(', ')}.`
+          : 'Hello Nasib’s Nursery, I would like to enquire about plants and produce.';
+        whatsappLink.href = `https://wa.me/918901452905?text=${encodeURIComponent(msg)}`;
+        emailLink.href = `mailto:nasibsnursery@gmail.com?subject=${encodeURIComponent('Nursery & Farm Enquiry')}&body=${encodeURIComponent(msg)}`;
+      }
+
+      checkboxes.forEach((cb) => cb.addEventListener('change', updateContactLinks));
+
+      const triggers = document.querySelectorAll('.enquire-trigger');
+      triggers.forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const category = trigger.dataset.category;
+          const checkbox = document.querySelector(`input[name="interest"][value="${category}"]`);
+          if (checkbox) {
+            checkbox.checked = true;
+            updateContactLinks();
+          }
+          document.getElementById('visit').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+    })();
+  </script>
+</body>
+
+</html>
